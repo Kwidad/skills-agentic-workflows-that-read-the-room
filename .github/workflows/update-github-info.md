@@ -12,6 +12,8 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+  fallback-models:
+    - gpt-5.6-luna
 tools:
   edit:
   web-fetch:
@@ -29,6 +31,11 @@ safe-outputs:
     allowed-files:
       - site/content/github-info.md
   noop:
+  threat-detection:
+    engine:
+      id: copilot
+      fallback-models:
+        - gpt-5.6-luna
 ---
 
 # Update Mona's GitHub Info website
