@@ -19,6 +19,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[Mona] "
@@ -34,12 +35,13 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md` before editing.
 
-Use web-fetch to review both official sources:
+Use web-fetch to review these sources:
 
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Select recent items that add practical value for developers and fit the site's focus. Verify details from the linked official source pages, avoid repeating existing coverage, and do not infer unsupported product behavior.
+Select recent items that add practical value for developers and fit the site's focus. Verify details from the linked source pages, avoid repeating existing coverage, and do not infer unsupported product behavior.
 
 Update only `site/content/github-info.md`. Keep additions short and practical, preserve its existing themes, and link each update to its GitHub Blog or GitHub Changelog source.
 
